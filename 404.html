@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Decklist Comparisons</title>
+  </head>
+  <body>
+    <script>
+      (function() {
+        var redirect = window.location.pathname.replace(/^\/decklists/, "") +
+          window.location.search + window.location.hash;
+        window.location.replace("/decklists/?redirect=" + encodeURIComponent(redirect));
+      })();
+    </script>
+  </body>
+</html>
